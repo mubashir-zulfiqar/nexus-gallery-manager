@@ -3,7 +3,7 @@
  * Plugin Name: Nexus Gallery Manager
  * Description: Addon for Nexus Elements — manage large gallery collections from the WordPress dashboard with search, pagination, and bulk editing.
  * Plugin URI:  https://yourfreelancesite.com/
- * Version:     1.1.0
+ * Version:     1.1.1
  * Author:      Mubashir Zulfiqar
  * Text Domain: nexus-gallery-manager
  */
@@ -32,7 +32,7 @@ function ngm_notice_missing_nexus_elements() {
 function ngm_init() {
     if ( ! ngm_check_nexus_elements() ) return;
 
-    define( 'NEXUS_GALLERY_MANAGER', '1.1.0' );
+    define( 'NEXUS_GALLERY_MANAGER', '1.1.1' );
 
     require_once __DIR__ . '/includes/cpt.php';
     require_once __DIR__ . '/includes/admin-page.php';
