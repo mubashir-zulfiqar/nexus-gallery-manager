@@ -1,0 +1,112 @@
+/* ── Nexus Gallery Manager — Admin Styles ─────────────────────────────────── */
+
+.ngm-meta-box {
+    padding: 4px 0;
+}
+
+.ngm-field {
+    margin-bottom: 20px;
+}
+
+.ngm-label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #1d2327;
+    font-size: 13px;
+}
+
+.ngm-radio-group {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+}
+
+.ngm-radio-label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.ngm-radio-label input[type="radio"] {
+    margin: 0;
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+.ngm-input {
+    width: 100%;
+    max-width: 600px;
+    padding: 7px 10px;
+    border: 1px solid #c3c4c7;
+    border-radius: 4px;
+    font-size: 13px;
+    color: #2c3338;
+    background: #fff;
+    box-sizing: border-box;
+    transition: border-color 0.15s;
+}
+
+.ngm-input:focus {
+    border-color: #2271b1;
+    outline: none;
+    box-shadow: 0 0 0 1px #2271b1;
+}
+
+.ngm-input-short {
+    max-width: 160px;
+}
+
+.ngm-select {
+    min-width: 240px;
+    padding: 7px 10px;
+    border: 1px solid #c3c4c7;
+    border-radius: 4px;
+    font-size: 13px;
+    color: #2c3338;
+    background: #fff;
+    cursor: pointer;
+}
+
+.ngm-desc {
+    margin: 5px 0 0;
+    font-size: 12px;
+    color: #646970;
+    font-style: italic;
+}
+
+.ngm-video-fields,
+.ngm-photo-fields {
+    border-left: 3px solid #d63384;
+    padding-left: 16px;
+    margin-top: 16px;
+}
+
+.ngm-photo-fields {
+    border-color: #2271b1;
+}
+
+/* ── Type badge in list table ── */
+.ngm-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 2px 10px;
+    border-radius: 9999px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.ngm-badge-video {
+    background: #fdf2f8;
+    color: #d63384;
+}
+
+.ngm-badge-photo {
+    background: #eff6ff;
+    color: #2271b1;
+}
